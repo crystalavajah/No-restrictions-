@@ -951,7 +951,7 @@
                  `*ESTIMATED TOTAL:* ${formatNaira(total)}${plusSuffix}\n\n` +
                  `Please confirm final delivery fee & send your bank account details to complete payment.`;
 
-      const whatsappURL = "https://wa.me" + phoneNumber + "?text=" + encodeURIComponent(message);
+      const whatsappURL = "https://wa.me/" + phoneNumber + "?text=" + encodeURIComponent(message);
 window.location.href = whatsappURL;
     }
   </script>
